@@ -1,0 +1,16 @@
+seed: 42
+validation_folds: 5
+cv_folds: 3
+false_positive_budget: 0.05
+bootstrap_replicates: 2000
+near_request_cosine: 0.91
+near_min_request_chars: 35
+features:
+  request_chars: 1600
+  candidate_chars: 2200
+  tool_spec_chars: 1800
+  history_events: 8
+  history_event_chars: 450
+  word_vocabulary: 12000
+  char_vocabulary: 14000
+  svd_dimensions: 32
